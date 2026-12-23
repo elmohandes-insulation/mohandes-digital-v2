@@ -1,0 +1,5 @@
+# robots.txt — المهندس للخدمات الرقمية (نسخة متعددة الصفحات)
+User-agent: *
+Allow: /
+
+Sitemap: https://elmohandes-insulation.github.io/mohandes-digital-v2/sitemap.xml
